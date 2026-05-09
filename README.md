@@ -11,9 +11,9 @@ Here are the actual results of the custom spatial domain filters and matrix oper
 | <img src="puppy.png" width="300"/> | <img src="gaussian_filtered_puppy_21_2.000000.png" width="300"/> |
 
 ### 2. Mean (Average) Filter
-| Original Image | Mean Filter Applied (3x3 Kernel) |
+| Original Image | Mean Filter Applied |
 | :---: | :---: |
-| <img src="creep.jpg" width="300"/> | <img src="mean_filtered_creep_3x3.jpg" width="300"/> |
+| <img src="creep.jpg" width="300"/> | <img src="mean_filtered_creep_3.jpg" width="300"/> |
 
 ### 3. Image Matrix Mathematics (Operator Overloading)
 Demonstrating pixel-by-pixel addition and subtraction using custom `GrayscaleImage` operators (`+`, `-`):
